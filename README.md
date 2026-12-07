@@ -2,13 +2,13 @@
 
 ## 苹果定位分流
 
-所有 33 份 `Clash/config/*.ini` 转换模板、`Clash/pref.ini` 默认转换配置和两份 `Clash/mixed/*Full.yaml` 完整配置均包含 `苹果定位` 选择组，选项顺序为 `REJECT`、`DIRECT`，首次加载默认拒绝。
+所有 33 份 `Clash/config/*.ini` 转换模板、`Clash/pref.ini` 默认转换配置和两份 `Clash/mixed/*Full.yaml` 完整配置均包含 `📍 苹果定位` 选择组，选项顺序为 `REJECT`、`DIRECT`，首次加载默认拒绝。转换模板使用名称中的定位标志，以兼容不支持独立图标字段的转换器；两份完整 Mihomo 配置另提供 `Clash/icons/location.svg` 定位图标。
 
-仅精确匹配 `gs-loc.apple.com`、`gs-loc-cn.apple.com`，并优先于其他分流规则。按[参考讨论](https://github.com/Reukix/Reloc/issues/47)，不屏蔽整个 `ls.apple.com`，避免扩大到地图等服务。需要恢复这两个端点时，将 `苹果定位` 切到 `DIRECT`。
+仅精确匹配 `gs-loc.apple.com`、`gs-loc-cn.apple.com`，并优先于其他分流规则。按[参考讨论](https://github.com/Reukix/Reloc/issues/47)，不屏蔽整个 `ls.apple.com`，避免扩大到地图等服务。需要恢复这两个端点时，将 `📍 苹果定位` 切到 `DIRECT`。
 
 共享规则为 `Clash/AppleLocation.list`，Classical provider 为 `Clash/Providers/AppleLocation.yaml`。`GeneralClashConfig.yml` 和 `mixed/CCXfix.yaml` 仅提供通用设置，不覆盖分流组或规则，应与上述完整配置或转换模板配合使用。
 
-规则文件位于 `master` 分支。更新订阅后检查是否出现 `苹果定位`；转换器缓存旧模板时需等待缓存刷新。客户端若保存过该组选择，会沿用用户选择。仅节点链接订阅不携带分流组，需使用完整配置订阅。
+规则文件位于 `master` 分支。更新订阅后检查是否出现 `📍 苹果定位`，并核对当前启用的配置，而非另一份同地址订阅。转换器与客户端都可能保留旧配置；应分别检查服务器返回内容、订阅文件及实际运行规则。客户端若保存过该组选择，会沿用用户选择。仅节点链接订阅不携带分流组，需使用完整配置订阅。
 
 * 项目基于CC-BY-SA-4.0协议发布  [![CC-BY-SA-4.0](https://licensebuttons.net/l/by-sa/4.0/88x31.png)](https://creativecommons.org/licenses/by-sa/4.0/deed.zh)
 * 仅推荐未root的安卓手机使用。
