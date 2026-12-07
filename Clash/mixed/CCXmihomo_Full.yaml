@@ -121,13 +121,6 @@ dns:
   nameserver-policy: {}
 
 proxy-groups:
-  - name: 📍 苹果定位
-    icon: https://raw.githubusercontent.com/ccccxp/ACL4SSRmaster/master/Clash/icons/location.svg
-    type: select
-    proxies:
-      - REJECT
-      - DIRECT
-
   - name: 代理模式
     type: select
     icon: https://fastly.jsdelivr.net/gh/clash-verge-rev/clash-verge-rev.github.io@main/docs/assets/icons/adjust.svg
@@ -438,6 +431,12 @@ proxy-groups:
       - 🇳🇴 挪威 - 手动选择
       - 其他 - 自动选择
       - 其他 - 手动选择
+      - DIRECT
+
+  - name: 📍 苹果定位
+    type: select
+    proxies:
+      - REJECT
       - DIRECT
 
   - name: 微软服务

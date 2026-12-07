@@ -2,7 +2,7 @@
 
 ## 苹果定位分流
 
-所有 33 份 `Clash/config/*.ini` 转换模板、`Clash/pref.ini` 默认转换配置和两份 `Clash/mixed/*Full.yaml` 完整配置均包含 `📍 苹果定位` 选择组，选项顺序为 `REJECT`、`DIRECT`，首次加载默认拒绝。转换模板使用名称中的定位标志，以兼容不支持独立图标字段的转换器；两份完整 Mihomo 配置另提供 `Clash/icons/location.svg` 定位图标。
+所有 33 份 `Clash/config/*.ini` 转换模板、`Clash/pref.ini` 默认转换配置和两份 `Clash/mixed/*Full.yaml` 完整配置均包含 `📍 苹果定位` 选择组，选项顺序为 `REJECT`、`DIRECT`，首次加载默认拒绝。统一使用名称中的 `📍` Emoji，不使用独立图片图标。含“苹果 AI”的模板将定位分组紧接其后；不含“苹果 AI”的模板保留原有分组体系，完整 Mihomo 配置将其放在“苹果服务”之后。分组显示顺序不改变定位规则的优先匹配顺序。
 
 仅精确匹配 `gs-loc.apple.com`、`gs-loc-cn.apple.com`，并优先于其他分流规则。按[参考讨论](https://github.com/Reukix/Reloc/issues/47)，不屏蔽整个 `ls.apple.com`，避免扩大到地图等服务。需要恢复这两个端点时，将 `📍 苹果定位` 切到 `DIRECT`。
 
