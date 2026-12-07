@@ -1,0 +1,4 @@
+# Reference: https://github.com/Reukix/Reloc/issues/47
+payload:
+  - DOMAIN,gs-loc.apple.com
+  - DOMAIN,gs-loc-cn.apple.com

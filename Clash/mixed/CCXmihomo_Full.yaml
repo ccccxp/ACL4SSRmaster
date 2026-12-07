@@ -121,6 +121,12 @@ dns:
   nameserver-policy: {}
 
 proxy-groups:
+  - name: 苹果定位
+    type: select
+    proxies:
+      - REJECT
+      - DIRECT
+
   - name: 代理模式
     type: select
     icon: https://fastly.jsdelivr.net/gh/clash-verge-rev/clash-verge-rev.github.io@main/docs/assets/icons/adjust.svg
@@ -1395,6 +1401,8 @@ rule-providers:
     url: https://raw.githubusercontent.com/RealSeek/Clash_Rule_DIY/refs/heads/mihomo/PROXY/no_ip/Telegram_no_ip.yaml
     path: ./ruleset/RealSeek/Clash_Rule_DIY/PROXY/no_ip/Telegram_no_ip.yaml
 rules:
+  - DOMAIN,gs-loc.apple.com,苹果定位
+  - DOMAIN,gs-loc-cn.apple.com,苹果定位
   - RULE-SET,Reject_no_ip,REJECT
   - RULE-SET,Reject_domainset,REJECT
   - RULE-SET,Reject_no_ip_drop,REJECT-DROP

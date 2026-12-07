@@ -1,0 +1,4 @@
+# Apple location endpoints; deliberately do not block the ls.apple.com suffix.
+# Reference: https://github.com/Reukix/Reloc/issues/47
+DOMAIN,gs-loc.apple.com
+DOMAIN,gs-loc-cn.apple.com
